@@ -1,6 +1,6 @@
 import os
 
-MESSAGE = "Family chat, 2 AM: he opened me four times and chose nothing, the cheese and I feel personally mocked."
+MESSAGE = "Fourth visit tonight, champ: the leftovers have started a betting pool on whether this time you actually take something."
 
 
 def main() -> None:
